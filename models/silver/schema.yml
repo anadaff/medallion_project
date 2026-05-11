@@ -1,0 +1,4 @@
+models:
+  - name: sales_enriched
+    tests:
+      - valid_order_dates
